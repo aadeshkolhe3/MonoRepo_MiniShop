@@ -18,7 +18,7 @@
 
 	<dependencies>
 
-		<!-- API Gateway -->
+		<!-- Spring Cloud API Gateway - WebFlux -->
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-gateway-server-webflux</artifactId>

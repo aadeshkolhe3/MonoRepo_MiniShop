@@ -17,7 +17,7 @@
 
 	<dependencies>
 
-		<!-- Spring Web -->
+		<!-- Spring Web MVC -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-webmvc</artifactId>
