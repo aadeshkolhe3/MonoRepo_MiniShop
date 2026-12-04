@@ -17,6 +17,12 @@
 	<artifactId>api-gateway</artifactId>
 
 	<dependencies>
+		<!-- Testing -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-test</artifactId>
+			<scope>test</scope>
+		</dependency>
 
 		<!-- Spring Cloud API Gateway - WebFlux -->
 		<dependency>
